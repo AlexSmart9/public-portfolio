@@ -1,0 +1,37 @@
+import styles from './About.module.css';
+import { FaLinkedin, FaGithub } from "react-icons/fa";
+
+const About = () => {
+
+  return (
+    <section id="about" className={`${styles.about_section} flex-container`}>
+      <div className={`${styles.about_container} flex-container max-width-container`}>
+        <div className={`${styles.profile_container} flex-container`}>
+          <img src="/profile.jpg" alt="Foto de Alejandro" />
+          <button className={styles.download_button}>Descargar CV</button>
+        </div>
+        <div className={styles.content}>
+          <h1>Ingeniero En Sistemas</h1>
+          <h2>Desarrollo De Software, Redes, Aprendizaje Automático</h2>
+          <p>
+            Soy estudiante de Ingeniería en Sistemas y desarrollador de software enfocado en la creación de aplicaciones escalables. Mi especialidad actual es el desarrollo Full-Stack dentro del ecosistema de JavaScript y TypeScript (React, Node.js). Sin embargo, veo los lenguajes como herramientas, por lo que tengo la flexibilidad de adaptarme a nuevos entornos como Python si el proyecto lo requiere. Me apasiona ir más allá de la sintaxis para comprender la lógica y la arquitectura detrás del código. Además, dedico tiempo a expandir mi visión tecnológica estudiando activamente ramas como el aprendizaje automático y la ciberseguridad, lo que me permite diseñar soluciones cada vez más robustas.
+          </p>
+          <div className={`${styles.social_links} flex-container`}>
+            <div className={styles.link}>
+              <a className={styles.linkedin} href="https://www.linkedin.com/in/alejandro-martinez-esquivel-a899a4317" target="_blank" rel="noopener noreferrer">
+                <FaLinkedin />
+              </a>
+            </div>
+            <div className={styles.link}>
+              <a className={styles.github} href="https://github.com/AlexSmart9" target="_blank" rel="noopener noreferrer">
+                <FaGithub />
+            </a>
+            </div>
+        </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default About;
