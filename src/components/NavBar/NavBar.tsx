@@ -55,7 +55,7 @@ const handleMenu = () => {
           Sobre mi
         </HashLink>
         <HashLink to='#projects' className={styles.link} onClick={closeMenu}>
-          Projectos
+          Proyectos
         </HashLink>
         <HashLink to='#skills' className={styles.link} onClick={closeMenu}>
           Habilidades
