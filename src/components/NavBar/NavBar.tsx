@@ -35,6 +35,7 @@ const handleMenu = () => {
     setIsDarkMode(!isDarkMode);
   }
 
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <nav className={`${styles.navbar} flex-container`}>
@@ -50,12 +51,24 @@ const handleMenu = () => {
         <img src="/MAELogo.png" alt="" />
       </div>
       <div className={`${styles.links__container} flex-container` + (isMenuOpen ? ` ${styles.open}` : '')}>
-        <HashLink to='#about' className={styles.link}>Sobre mi</HashLink>
-        <HashLink to='#projects' className={styles.link}>Projectos</HashLink>
-        <HashLink to='#skills' className={styles.link}>Habilidades</HashLink>
-        <HashLink to='#certifications' className={styles.link}>Educación</        HashLink>
-        <HashLink to='#contact' className={styles.link}>Contacto</HashLink>
-        <Link to='/blog' className={styles.link}>Blog</Link>
+        <HashLink to='#about' className={styles.link} onClick={closeMenu}>
+          Sobre mi
+        </HashLink>
+        <HashLink to='#projects' className={styles.link} onClick={closeMenu}>
+          Projectos
+        </HashLink>
+        <HashLink to='#skills' className={styles.link} onClick={closeMenu}>
+          Habilidades
+        </HashLink>
+        <HashLink to='#certifications' className={styles.link} onClick={closeMenu}>
+          Educación
+        </HashLink>
+        <HashLink to='#contact' className={styles.link} onClick={closeMenu}>
+          Contacto
+        </HashLink>
+        <Link to='/blog' className={styles.link} onClick={closeMenu}>
+          Blog
+        </Link>
       </div>    
       <div className={styles.toggles}>
         <input
