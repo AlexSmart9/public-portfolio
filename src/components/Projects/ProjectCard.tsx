@@ -68,7 +68,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
                   href={project.repo_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={styles.action_link}
+                  className={`${styles.action_link} ${styles.secondary_link}`}
                   onClick={handleLinkClick}
                 >
                   <FaGithub size="1rem" /> Repo

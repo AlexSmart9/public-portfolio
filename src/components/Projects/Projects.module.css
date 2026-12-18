@@ -29,7 +29,7 @@
   padding: 16px 8px;
   width: 100%;
 
-  /* Ocultar scrollbar nativo */
+ 
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
@@ -38,7 +38,7 @@
   display: none;
 }
 
-/* En móvil: la tarjeta ocupa 85% para dejar asomar la siguiente como pista visual */
+
 .card_slot {
   flex: 0 0 85%;
   height: 380px;
@@ -49,7 +49,7 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* En móvil ocultamos las flechas para priorizar el gesto táctil */
+
 .nav_button {
   display: none;
 }
@@ -67,24 +67,19 @@
     margin-bottom: 40px;
   }
 
+  .carousel_wrapper {
+    gap: 16px;
+  }
   .carousel_track {
     gap: 24px;
     padding: 20px 10px;
   }
 
-  .card_slot {
-    flex: 0 0 320px;
-    height: 400px;
-  }
-
-  /* Activamos las flechas solo cuando hay espacio suficiente */
   .nav_button {
     display: flex;
     align-items: center;
     justify-content: center;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
+    flex-shrink: 0;
     z-index: 10;
     width: 44px;
     height: 44px;
@@ -98,15 +93,9 @@
   }
 
   .nav_button:hover {
-    transform: translateY(-50%) scale(1.1);
+    transform: scale(1.1);
     filter: brightness(1.1);
   }
 
-  .prev {
-    left: -20px;
-  }
-
-  .next {
-    right: -20px;
-  }
+  
 }
