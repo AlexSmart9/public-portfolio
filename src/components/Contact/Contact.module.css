@@ -1,0 +1,177 @@
+/* =========================================
+   1. ESTILOS BASE (MOBILE FIRST)
+   ========================================= */
+.contact_section {
+  padding: 40px 16px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section_title {
+  text-align: center;
+  margin-bottom: 32px;
+  color: var(--text-color);
+  font-size: 1.8rem;
+}
+
+.contact_container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.contact_info h3 {
+  color: var(--text-color);
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.contact_info p {
+  color: var(--text-color);
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.direct_links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.direct_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: var(--surface-color);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.direct_link:hover {
+  transform: translateX(4px);
+  color: var(--primary-color);
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 12px;
+  background-color: var(--surface-color);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+}
+
+.hidden_field {
+  display: none;
+}
+
+.input_group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input_group label {
+  color: var(--text-color);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.input_group input,
+.input_group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  background-color: var(--bg-color, transparent);
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input_group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.input_group input:focus,
+.input_group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+
+.submit_button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: var(--text-on-primary, #ffffff);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+}
+
+.submit_button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.submit_button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.feedback {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.success {
+  color: #16a34a;
+}
+
+.error {
+  color: #ef4444;
+}
+
+/* =========================================
+   2. TABLET Y ESCRITORIO (min-width: 768px)
+   ========================================= */
+@media (min-width: 768px) {
+  .contact_section {
+    padding: 60px 24px 80px;
+  }
+
+  .section_title {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+  }
+
+  .contact_container {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .contact_form {
+    padding: 32px;
+  }
+}
