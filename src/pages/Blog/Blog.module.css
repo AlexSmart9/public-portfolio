@@ -1,0 +1,181 @@
+/* =========================================
+   1. ESTILOS BASE (MOBILE FIRST)
+   ========================================= */
+.blog_page {
+  min-height: 100vh;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 20px 16px 64px;
+}
+
+.top_bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.back_button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.back_button:hover {
+  transform: translateX(-4px);
+  color: var(--primary-color);
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.page_title {
+  color: var(--text-color);
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.page_subtitle {
+  color: var(--text-color);
+  opacity: 0.8;
+  font-size: 0.98rem;
+  margin: 0 0 24px;
+}
+
+.search_wrapper {
+  position: relative;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.search_icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-color);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.search_input {
+  width: 100%;
+  padding: 12px 16px 12px 42px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search_input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+
+.posts_feed {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.post_card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 18px;
+  border-radius: 14px;
+  background-color: var(--surface-color);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border-left: 4px solid var(--primary-color);
+}
+
+.post_meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  opacity: 0.7;
+  text-transform: capitalize;
+}
+
+.post_title {
+  color: var(--text-color);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.image_wrapper {
+  width: 100%;
+  max-height: 360px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: center;
+}
+
+.post_image {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.post_content {
+  color: var(--text-color);
+  opacity: 0.92;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+.status_message {
+  text-align: center;
+  color: var(--text-color);
+  opacity: 0.8;
+  padding: 40px 16px;
+}
+
+/* =========================================
+   2. TABLET Y ESCRITORIO (min-width: 768px)
+   ========================================= */
+@media (min-width: 768px) {
+  .blog_page {
+    padding: 36px 24px 80px;
+  }
+
+  .page_title {
+    font-size: 2.5rem;
+  }
+
+  .post_card {
+    padding: 32px;
+    gap: 16px;
+  }
+
+  .post_title {
+    font-size: 1.65rem;
+  }
+
+  .post_content {
+    font-size: 1.04rem;
+  }
+}

@@ -7,6 +7,7 @@ import { IoSunnyOutline } from "react-icons/io5";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { IoClose } from "react-icons/io5";
 
+
 const Navbar = () => {
 
   const [isDarkMode, setIsDarkMode] = useState(() => {
@@ -51,19 +52,19 @@ const handleMenu = () => {
         <img src="/MAELogo.png" alt="" />
       </div>
       <div className={`${styles.links__container} flex-container` + (isMenuOpen ? ` ${styles.open}` : '')}>
-        <HashLink to='#about' className={styles.link} onClick={closeMenu}>
+        <HashLink to='/#about' className={styles.link} onClick={closeMenu}>
           Sobre mi
         </HashLink>
-        <HashLink to='#projects' className={styles.link} onClick={closeMenu}>
+        <HashLink to='/#projects' className={styles.link} onClick={closeMenu}>
           Proyectos
         </HashLink>
-        <HashLink to='#skills' className={styles.link} onClick={closeMenu}>
+        <HashLink to='/#skills' className={styles.link} onClick={closeMenu}>
           Habilidades
         </HashLink>
-        <HashLink to='#certifications' className={styles.link} onClick={closeMenu}>
+        <HashLink to='/#certifications' className={styles.link} onClick={closeMenu}>
           Educación
         </HashLink>
-        <HashLink to='#contact' className={styles.link} onClick={closeMenu}>
+        <HashLink to='/#contact' className={styles.link} onClick={closeMenu}>
           Contacto
         </HashLink>
         <Link to='/blog' className={styles.link} onClick={closeMenu}>
