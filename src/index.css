@@ -13,7 +13,7 @@
   --surface-color: #1f2937;
   --text-color: #f9fafb;
   --text-muted: #9ca3af;
-  --primary-color: #07145f;
+  --primary-color: #2c40b4;
   --border-color: #374151;
   --bg-alt: #1e293b;
 }
@@ -71,6 +71,36 @@ a {
   align-items: center;
 }
 
+/* =========================================
+   SCROLLBAR PERSONALIZADA
+   ========================================= */
+
+/* Chrome, Edge, Brave y Safari */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 999px;
+  border: 2px solid var(--bg-color); /* Crea un pequeño margen visual */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.15);
+}
+
+/* Firefox (y navegadores sin soporte ::-webkit-scrollbar) */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-color) var(--bg-color);
+  }
+}
 
 .max-width-container {
   max-width: 1200px;
