@@ -61,6 +61,34 @@
   display: none;
 }
 
+
+/* En tus estilos base (Mobile First) */
+.skeleton_card {
+  flex: 0 0 85%;
+  scroll-snap-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--surface-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.skeleton_body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skeleton_tags {
+  display: flex;
+  gap: 8px;
+}
+
+.skeleton_buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
 /* =========================================
    2. TABLET Y ESCRITORIO (min-width: 768px)
    ========================================= */
@@ -104,5 +132,7 @@
     filter: brightness(1.1);
   }
 
-  
+ .skeleton_card {
+    flex: 0 0 320px;
+  } 
 }

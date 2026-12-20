@@ -72,7 +72,7 @@ a {
 }
 
 /* =========================================
-   SCROLLBAR PERSONALIZADA
+   SCROLLBAR PERSONALIZADO
    ========================================= */
 
 /* Chrome, Edge, Brave y Safari */
@@ -87,7 +87,7 @@ a {
 ::-webkit-scrollbar-thumb {
   background-color: var(--primary-color);
   border-radius: 999px;
-  border: 2px solid var(--bg-color); /* Crea un pequeño margen visual */
+  border: 2px solid var(--bg-color); 
 }
 
 ::-webkit-scrollbar-thumb:hover {

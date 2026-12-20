@@ -3,6 +3,7 @@ import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 import { useFetch } from "../../hooks/useFetch";
 import type { Certification } from "../../types/certification";
 import styles from "./Certifications.module.css";
+import Skeleton from "../Skeleton/Skeleton";
 
 /**
  * Formatea una fecha YYYY-MM-DD a un formato legible en español (ej. "Abr 2026").
@@ -44,7 +45,25 @@ const Certifications = () => {
   if (loading) {
     return (
       <section id="certifications" className={styles.certifications_section}>
-        <p>Cargando certificaciones...</p>
+        <h2 className={styles.section_title}>Educación y Certificaciones</h2>
+
+        <div className={styles.carousel_wrapper}>
+          <div className={styles.carousel_track}>
+            {Array.from({ length: 3 }).map((_, index) => (
+              <div key={index} className={styles.cert_card}>
+                <Skeleton height="220px" borderRadius="0" />
+
+                <div className={styles.card_body}>
+                  <Skeleton width="80%" height="20px" />
+                  <div className={styles.cert_meta}>
+                    <Skeleton width="45%" height="14px" />
+                    <Skeleton width="25%" height="14px" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
     );
   }

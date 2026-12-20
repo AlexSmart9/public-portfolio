@@ -4,6 +4,7 @@ import type { IconType } from "react-icons";
 import { useFetch } from "../../hooks/useFetch";
 import type { Skill } from "../../types/skill";
 import styles from "./Skills.module.css";
+import Skeleton from "../Skeleton/Skeleton";
 
 /**
  * Mapa de colores oficiales por tecnología para mantener consistencia visual.
@@ -57,7 +58,33 @@ const Skills = () => {
   if (loading) {
     return (
       <section id="skills" className={styles.skills_section}>
-        <p>Cargando habilidades...</p>
+        <h2 className={styles.section_title}>Habilidades</h2>
+
+        {/* --- Esqueleto Habilidades Técnicas --- */}
+        <div className={styles.category_group}>
+          <h3 className={styles.category_title}>Habilidades Técnicas</h3>
+          <div className={styles.skills_grid}>
+            {Array.from({ length: 8 }).map((_, index) => (
+              <div key={index} className={styles.skill_card}>
+                <Skeleton width="36px" height="36px" borderRadius="8px" />
+                <Skeleton width="75%" height="14px" />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* --- Esqueleto Habilidades Blandas --- */}
+        <div className={styles.category_group}>
+          <h3 className={styles.category_title}>Habilidades Blandas</h3>
+          <div className={styles.skills_grid}>
+            {Array.from({ length: 4 }).map((_, index) => (
+              <div key={index} className={styles.skill_card}>
+                <Skeleton width="36px" height="36px" borderRadius="8px" />
+                <Skeleton width="75%" height="14px" />
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
     );
   }
