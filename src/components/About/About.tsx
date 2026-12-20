@@ -19,7 +19,14 @@ const About = () => {
         </p>
 
         <div className={styles.cv_wrapper}>
-          <button className={styles.download_button}>Descargar CV</button>
+          <a
+            href="/CV_Alejandro_Martinez.pdf"
+            download="CV_Alejandro_Martinez.pdf"
+            className={styles.download_button}
+            aria-label="Descargar CV"
+          >
+            Descargar CV
+          </a>
         </div>
 
         <div className={styles.social_links}>
