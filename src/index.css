@@ -6,6 +6,8 @@
   --primary-color: #7C3AED;
   --border-color: #e5e7eb;
   --bg-alt: #f3f4f6;
+  --skeleton-bg: #e2e8f0;
+  --skeleton-shimmer: rgba(255, 255, 255, 0.65);
 }
 
 [data-theme="dark"] {
@@ -16,6 +18,8 @@
   --primary-color: #2c40b4;
   --border-color: #374151;
   --bg-alt: #1e293b;
+  --skeleton-bg: var(--surface-color);
+  --skeleton-shimmer: rgba(255, 255, 255, 0.12);
 }
 
 *, *::before, *::after {
