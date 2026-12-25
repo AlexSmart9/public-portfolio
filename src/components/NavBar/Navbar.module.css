@@ -29,6 +29,33 @@
   font-weight: 700;
 }
 
+.link {
+  position: relative;
+  transition: color 0.25s ease;
+  cursor: pointer;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.link:hover {
+  color: var(--primary-color);
+}
+
+.link:hover::after {
+  transform: scaleX(1);
+}
+
 .theme_checkbox {
   display: none;
 }
@@ -49,16 +76,16 @@
 }
 
 .theme_checkbox:checked + .theme_label {
-  background-color: #0e1520; /* Fondo azul oscuro/gris para modo noche */
+  background-color: #0e1520;
 }
 
-/* 4. Estilos para que los iconos no estorben */
+
 .icon_sun, .icon_moon {
   font-size: 14px;
   user-select: none;
 }
 
-/* 5. La bolita deslizante */
+
 .ball {
   background-color: #ffffff;
   width: 24px;
@@ -75,7 +102,7 @@
   display: none;
 }
 
-/* 6. El movimiento: Si el checkbox está :checked, movemos la bolita del hermano (+ .theme_label) hacia la derecha */
+
 .theme_checkbox:checked + .theme_label .ball {
   transform: translateX(30px);
 }
