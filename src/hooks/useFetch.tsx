@@ -32,8 +32,6 @@ export function useFetch<T>(endpoint: string): UseFetchResult<T> {
         const result: T = await response.json();
         setData(result);
 
-        console.log("Data fetched successfully:", result);
-
       } catch (err) {
         if (err instanceof Error && err.name !== 'AbortError') {
           setError(err.message);
